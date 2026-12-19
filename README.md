@@ -1,3 +1,8 @@
+<!-- imported-from-upstream -->
+**Originally created by [@wassim249](https://github.com/wassim249) in [wassim249/fastapi-langgraph-agent-production-ready-template](https://github.com/wassim249/fastapi-langgraph-agent-production-ready-template).** Imported under the **MIT** license with the original commit history, license, and credits preserved.
+
+---
+
 # FastAPI LangGraph Agent Template
 
 A production-ready template for building AI agent backends with FastAPI and LangGraph. Handles the hard parts — stateful conversations, long-term memory, tool calling, observability, rate limiting, auth — so you can focus on your agent logic.
